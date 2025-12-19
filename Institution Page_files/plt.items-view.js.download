@@ -1,0 +1,6 @@
+"use strict";(self.odspNextWebpackJsonp=self.odspNextWebpackJsonp||[]).push([["plt.items-view"],{353:(e,t,n)=>{n.d(t,{a:()=>i,b:()=>r,c:()=>s,d:()=>o,e:()=>a});const a={NO_PERMISSION:0,OPEN_IN_EXCEL:1,OPEN_IN_ONENOTE:2,OPEN_IN_POWERPOINT:3,OPEN_IN_WORD:4,OPEN_IN_VISIO:5,OPEN_IN_PROJECT:6,OPEN_IN_PUBLISHER:7},i=a.OPEN_IN_EXCEL,r=a.OPEN_IN_POWERPOINT,o=a.OPEN_IN_WORD,s=a.OPEN_IN_VISIO;a.OPEN_IN_ONENOTE}
+,366:(e,t,n)=>{n.d(t,{a:()=>i,b:()=>r});var a=n(31);const i=!n(0).a.isActivated("3B743EF2-9494-4DB5-AB99-86AF4BD63A63");function r(e,t){const n=new a.a(e).authority;return e.indexOf("/v2.")>-1&&!t?`${n}/_api/v2.1`:`${n}/v1.0`}}
+,351:(e,t,n)=>{function a(e){return e.remoteItem?.parentReference||e.parentReference}n.d(t,{a:()=>a})}
+,364:(e,t,n)=>{n.d(t,{a:()=>i});var a=n(365);function i(e){return(0,a.a)({endpoint:e.endpoint,driveId:e.driveId,itemId:e.itemId})}}
+,354:(e,t,n)=>{var a;n.d(t,{a:()=>i,b:()=>r}),function(e){e[e.all=31]="all",e[e.folders=2]="folders",e[e.photos=8]="photos",e[e.documents=16]="documents",e[e.music=32]="music"}(a||(a={}));const i="ft",r="ext"}
+}]),define("plt.items-view",[],{});

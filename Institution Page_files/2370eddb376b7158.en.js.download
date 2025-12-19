@@ -1,0 +1,2 @@
+globalThis['cmsg']['assets'] = globalThis['cmsg']['assets'] || {};
+globalThis['cmsg']['assets']["en"] = Object.assign(globalThis['cmsg']['assets']["en"] || {}, {"3708":{"js":["c8af42c012e3be31.strings.js"],"css":[]},"39394":{"js":["4187c4d7da410325.strings.js"],"css":[]}});
